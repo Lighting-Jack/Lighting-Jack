@@ -1,5 +1,6 @@
-## Hi there 👋
+## Account Takeover by LOBO 
 
+Demonstrating critical account takeover risks through safe and non-malicious security testing. No harmful files, malware, or malicious code involved.
 <!--
 **Lighting-Jack/Lighting-Jack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
